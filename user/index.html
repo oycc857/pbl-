@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的图书馆 - 用户首页</title>
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+<body>
+    <script src="../js/storage.js"></script>
+    <script src="../js/auth.js"></script>
+    <script>
+        if (!checkLogin()) {} // 检查登录状态
+    </script>
+    
+    <div class="header">
+        <h1>图书信息查询</h1>
+        <div id="userInfo">
+            欢迎，<span id="userName"></span> &nbsp;
+            <button onclick="logout()">安全退出</button>
+        </div>
+    </div>
+    
+    <div class="main-layout">
+        <aside class="sidebar">
+            <nav>
+                <h3>个人中心</h3>
+                <a href="index.html" class="active">图书馆</a>
+                <a href="records.html">我的借阅</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h3>全部图书列表</h3>
+            <div class="action-bar">
+                <input type="text" id="searchBox" placeholder="搜索书名或作者">
+                <select id="categoryFilter">
+                    </select>
+            </div>
+
+            <div class="data-view">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>书名</th>
+                            <th>作者</th>
+                            <th>分类</th>
+                            <th>ISBN</th>
+                            <th>库存</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookList">
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/user_app.js"></script>
+</body>
+</html>

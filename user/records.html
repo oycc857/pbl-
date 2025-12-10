@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的借阅 - 图书管理系统</title>
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+<body>
+    <script src="../js/storage.js"></script>
+    <script src="../js/auth.js"></script>
+    <script>
+        if (!checkLogin()) {} // 检查登录状态
+    </script>
+    
+    <div class="header">
+        <h1>我的借阅记录</h1>
+        <button onclick="logout()">安全退出</button>
+    </div>
+    
+    <div class="main-layout">
+        <aside class="sidebar">
+            <nav>
+                <h3>个人中心</h3>
+                <a href="index.html">图书馆</a>
+                <a href="records.html" class="active">我的借阅</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h3>您当前的借阅与历史记录</h3>
+            <div class="data-view">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>图书名称</th>
+                            <th>借阅日期</th>
+                            <th>应还日期</th>
+                            <th>状态</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="myRecordsList">
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/user_records.js"></script>
+</body>
+</html>

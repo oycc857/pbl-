@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>借阅记录管理 - 管理员</title>
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+<body>
+    <script src="../js/storage.js"></script>
+    <script src="../js/auth.js"></script>
+    <script>
+        if (!checkAdmin()) {} // 权限检查
+    </script>
+    
+    <div class="header"><h1>借阅记录管理</h1><button onclick="logout()">安全退出</button></div>
+    
+    <div class="main-layout">
+        <aside class="sidebar">
+            <nav>
+                <h3>数据管理</h3>
+                <a href="index.html">仪表盘</a>
+                <a href="book_management.html">图书管理</a>
+                <a href="user_management.html">用户管理</a>
+                <a href="record_management.html" class="active">借阅记录</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h3>所有借阅记录</h3>
+            <div class="action-bar">
+                <input type="text" id="searchBox" placeholder="搜索书名或用户名">
+            </div>
+
+            <div class="data-view">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>借阅用户</th>
+                            <th>图书名称</th>
+                            <th>借阅日期</th>
+                            <th>应还日期</th>
+                            <th>归还状态</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recordList">
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/record_management.js"></script>
+</body>
+</html>
