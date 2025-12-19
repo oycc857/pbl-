@@ -44,7 +44,7 @@
 快速开始
 ### 
 克隆项目
-git clone https://github.com/username/project.git
+git clone https://github.com/oycc857/pbl-.git
 ### 
 运行项目
 直接双击 index.html 或使用Live Server
